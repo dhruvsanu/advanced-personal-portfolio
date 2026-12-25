@@ -1,0 +1,5 @@
+[
+ ["repo","RepoPilot AI","AI","A guide for first-time open source contributors.","Choosing a first issue can take longer than fixing it. This prototype brings repository information and issue discovery into one view. A demo mode lets contributors explore the workflow when GitHub data is unavailable.","JavaScript · GitHub API"],
+ ["gram","AwaazGram","Web","A reporting platform for community issues.","Residents submit local concerns, departments verify them and colleges take on projects. The proposed workflow keeps the reporter informed through assignment, funding and progress updates.","React · Node.js · MongoDB"],
+ ["fraud","FraudVeda","AI","A social media threat monitoring prototype.","Our team explored how to warn people about suspicious social media activity while they browse. The browser extension and dashboard concept brings flagged activity into a single review queue.","Browser extension · Web dashboard"]
+]
